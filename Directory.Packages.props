@@ -3,7 +3,7 @@
     <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
   </PropertyGroup>
   <ItemGroup>
-    <PackageVersion Include="ShiroBot.SDK" Version="1.0.1" />
+    <PackageVersion Include="ShiroBot.SDK" Version="1.0.2" />
     <PackageVersion Include="Tomlyn" Version="2.10.1" />
   </ItemGroup>
 </Project>

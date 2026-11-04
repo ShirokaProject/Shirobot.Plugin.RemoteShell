@@ -78,7 +78,7 @@ Windows 使用 `powershell -ExecutionPolicy Bypass -File scripts/dev.ps1`；Wind
 ```sh
 dotnet run --project Tests/Verification -p:ShiroBotDevelopmentHostEnabled=false
 dotnet build -c Release
-dotnet run --project scripts/version-check -c Release -- bin/Release/net10.0/RemoteShell.dll 0.1.1 0.1.1
+dotnet run --project scripts/version-check -c Release -- bin/Release/net10.0/RemoteShell.dll 0.1.2 0.1.2
 ```
 
 验证覆盖默认关闭、空白名单、跨实例用户隔离、预设命令参数注入拦截、任意命令显式开启、配置热更新、标准输出/错误、退出码、输出限制、超时、取消、并发、卸载、shell 选择优先级、NO_COLOR 环境及跨分块 ANSI 清理。本机已实际验证 zsh/bash/pwsh/sh 的中文、颜色清理和退出码。Windows PowerShell/cmd 的参数构造有验证覆盖，仍需 Windows 实机测试。Release 输出位于 `bin/Release/net10.0/`；官方模板的 GitHub Actions 发布工作流已保留。
