@@ -9,8 +9,9 @@ using ShiroBot.SDK.Plugin;
 namespace RemoteShell;
 
 [BotPlugin("RemoteShell",
+    Models = [],
     Name = "RemoteShell",
-    Version = "0.1.2",
+    Version = "0.1.3",
     Author = "ShirokaProject",
     GithubRepo = "ShirokaProject/Shirobot.Plugin.RemoteShell",
     Description = "提供用户在远程执行Shell管理的功能",
